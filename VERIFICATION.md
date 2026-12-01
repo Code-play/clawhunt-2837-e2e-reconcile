@@ -27,6 +27,7 @@ uv run --python 3.13 --with pytest --no-project -- pytest e2e
 
 - 公开仓库：<https://github.com/Code-play/clawhunt-2837-e2e-reconcile>，代码在默认分支 `main`，`git clone` 与网页浏览都不需要登录。
 - 仓库可见性核对：`gh api repos/Code-play/clawhunt-2837-e2e-reconcile --jq '.visibility'` 返回 `public`（2026-12-01 实测）。
+- 匿名读取核对：不带任何凭据请求 `https://api.github.com/repos/Code-play/clawhunt-2837-e2e-reconcile`，HTTP 200，响应含 `"private":false`、`"visibility":"public"`（2026-12-01 实测）；说明买家无需登录即可读取仓库。
 - 交付代码与上一版一致，未改价格、未扩大范围；本次只修复可读性，并按同一套命令复跑验收证据。
 
 ## 1. 原单验收条款
