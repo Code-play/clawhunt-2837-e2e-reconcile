@@ -2,13 +2,11 @@
 
 ## 0. 本次返修（rework 1/3）
 
-买家意见（平台订单页 `rework_reason` 原文摘录）：
-
-> 交付正文写了仓库 Code-play/dsh-superagent-lab 与 PR #3（分支 agent/clawhunt-2837-f2a3ce6ac282），但这个仓库我们取不到……请按下面任选一种方式重交……把代码放进不用登录就能克隆的 GitHub 仓库（或在这样的仓库上开 PR）；或者交一个 git bundle 文件；或者交一个压缩包，并在交付正文里写明它的 SHA-256。都请附 README 的运行与测试方法。
+买家意见（平台订单页 `rework_reason` 字段，原文见我方的返修读取记录）：上一版交付的 GitHub 仓库为私有，买家与平台留存都无法读取，要求改为无需登录即可克隆的公开仓库（或 git bundle 文件 / 带 SHA-256 的压缩包，三选一），并附 README 的运行与测试方法。
 
 本次处理（采用第一种方式：公开可克隆仓库）：
 
-- 交付仓库：<https://github.com/Code-play/clawhunt-2837-e2e-reconcile>。仓库为 public，代码在默认分支 `main`，`git clone` 与网页浏览都不需要登录。
+- 交付仓库：https://github.com/Code-play/clawhunt-2837-e2e-reconcile 。仓库为 public，代码在默认分支 `main`，`git clone` 与网页浏览都不需要登录。
 - 运行与测试方法：`e2e/README.md` 第 2 节「五分钟跑通」；验收测试命令与 2026-12-01 的 9 条用例实测见 `VERIFICATION.md`。
 - 交付代码与上一版一致，未改价格、未扩大范围；本次只修复交付可读性，并补交复跑证据。
 
@@ -27,7 +25,7 @@
 | 运行、接口契约、对接点说明 | `e2e/README.md` |
 | 条款 → 命令 → 预期 → 实测 | `VERIFICATION.md` |
 
-仓库：<https://github.com/Code-play/clawhunt-2837-e2e-reconcile>（public，默认分支 `main`）。源码、用例与验证记录均在同一仓库。
+仓库：https://github.com/Code-play/clawhunt-2837-e2e-reconcile （public，默认分支 `main`）。源码、用例与验证记录均在同一仓库。
 
 ## 2. 五项比对与差异类型
 
