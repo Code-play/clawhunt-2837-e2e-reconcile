@@ -1,0 +1,133 @@
+{
+  "description": "Consistent synthetic dataset: all five rules pass. Reference date for the shipped tests is 2026-11-30.",
+  "rooms": [
+    {
+      "room_id": "R-101",
+      "room_name": "A座 101",
+      "space_type": "room",
+      "status": "rented",
+      "tenant_id": "T-001",
+      "tenant_name": "示例会员甲",
+      "lease_end": "2027-06-30",
+      "workstation_capacity": 4
+    },
+    {
+      "room_id": "R-102",
+      "room_name": "A座 102",
+      "space_type": "room",
+      "status": "vacant",
+      "tenant_id": null,
+      "tenant_name": null,
+      "lease_end": null,
+      "workstation_capacity": 4
+    },
+    {
+      "room_id": "R-201",
+      "room_name": "B座 201",
+      "space_type": "room",
+      "status": "rented",
+      "tenant_id": "T-002",
+      "tenant_name": "示例会员乙",
+      "lease_end": "2027-03-31",
+      "workstation_capacity": 6
+    },
+    {
+      "room_id": "OW-1",
+      "room_name": "联合办公区 1",
+      "space_type": "open_workstation",
+      "status": "rented",
+      "tenant_id": "T-003",
+      "tenant_name": "示例会员丙",
+      "lease_end": "2026-12-31",
+      "workstation_capacity": 20,
+      "rented_workstations": 12
+    },
+    {
+      "room_id": "OW-2",
+      "room_name": "联合办公区 2",
+      "space_type": "open_workstation",
+      "status": "vacant",
+      "tenant_id": null,
+      "tenant_name": null,
+      "lease_end": null,
+      "workstation_capacity": 10,
+      "rented_workstations": 0
+    }
+  ],
+  "leases": [
+    {
+      "lease_id": "L-101",
+      "space_id": "R-101",
+      "tenant_id": "T-001",
+      "tenant_name": "示例会员甲",
+      "start_date": "2025-07-01",
+      "end_date": "2027-06-30",
+      "status": "active"
+    },
+    {
+      "lease_id": "L-201",
+      "space_id": "R-201",
+      "tenant_id": "T-002",
+      "tenant_name": "示例会员乙",
+      "start_date": "2025-04-01",
+      "end_date": "2027-03-31",
+      "status": "active"
+    },
+    {
+      "lease_id": "L-OW1",
+      "space_id": "OW-1",
+      "tenant_id": "T-003",
+      "tenant_name": "示例会员丙",
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "status": "active"
+    }
+  ],
+  "contracts": [
+    {
+      "contract_id": "C-101",
+      "space_id": "R-101",
+      "tenant_id": "T-001",
+      "tenant_name": "示例会员甲",
+      "workstation_count": 4,
+      "start_date": "2025-07-01",
+      "end_date": "2027-06-30",
+      "status": "signed"
+    },
+    {
+      "contract_id": "C-201",
+      "space_id": "R-201",
+      "tenant_id": "T-002",
+      "tenant_name": "示例会员乙",
+      "workstation_count": 6,
+      "start_date": "2025-04-01",
+      "end_date": "2027-03-31",
+      "status": "signed"
+    },
+    {
+      "contract_id": "C-OW1A",
+      "space_id": "OW-1",
+      "tenant_id": "T-003",
+      "tenant_name": "示例会员丙",
+      "workstation_count": 5,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "status": "signed"
+    },
+    {
+      "contract_id": "C-OW1B",
+      "space_id": "OW-1",
+      "tenant_id": "T-003",
+      "tenant_name": "示例会员丙",
+      "workstation_count": 7,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "status": "signed"
+    }
+  ],
+  "dashboard": {
+    "occupancy_rate": 0.5,
+    "rented_workstations": 22,
+    "total_workstations": 44
+  }
+}
