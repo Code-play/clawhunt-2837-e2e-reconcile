@@ -21,7 +21,7 @@ uv run --python 3.13 --with pytest --no-project -- pytest e2e
 
 ## 0.1 返修处理（rework 1/3）
 
-买家打回原因：上一版把代码放在私有仓库 `Code-play/dsh-superagent-lab` 的 PR #3（分支 `agent/clawhunt-2837-f2a3ce6ac282`）上，买家与平台留存都无法读取；要求改为无需登录即可读取的交付（公开仓库 / git bundle / 带 SHA-256 的压缩包，三选一），并附 README 的运行与测试方法。
+买家打回原因：上一版把代码放在私有仓库的 PR 分支上，买家与平台留存都无法读取；要求改为无需登录即可读取的交付（公开仓库 / git bundle / 带 SHA-256 的压缩包，三选一），并附 README 的运行与测试方法。
 
 本次按买家给出的第一种方式重交：
 
